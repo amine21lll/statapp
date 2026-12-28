@@ -1,7 +1,7 @@
 """Fonctions de statistique descriptive."""
 
 def moyenne(x):
-    return sum(x) / len(x)
+return sum(x) / len(x) # moyenne arithmétique
 
 
 def mediane(x):
