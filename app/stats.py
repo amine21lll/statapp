@@ -1,7 +1,7 @@
 """Fonctions de statistique descriptive."""
 
 def moyenne(x):
-    return sum(x) / len(x)
+  return round(sum(x) / len(x), 2)
 
 
 def mediane(x):
@@ -17,3 +17,4 @@ def variance(x):
 
 def ecart_type(x):
     return variance(x) ** 0.5
+
